@@ -25,13 +25,13 @@
     "stream-buffers": "^3.0.3"
   },
   "scripts": {
-    "start": "expo start",
+    "start": "node init && expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "build": "expo export",
-    "build:web": "expo export -p web",
-    "build:apk": "eas build --platform android --profile preview"
+    "build": "node init && expo export",
+    "build:web": "node init && expo export -p web",
+    "build:apk": "node init && eas build --platform android --profile preview"
   },
   "devDependencies": {
     "@babel/core": "^7.25.0",
